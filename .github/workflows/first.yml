@@ -8,3 +8,8 @@ jobs:
         uses: actions/checkout@v4
         with:
           node-version: 24
+          cache: npm
+      - name: install dependancy
+        run: npm ci
+      - name: make react build
+        run: npm react build
