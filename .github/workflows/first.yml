@@ -1,5 +1,12 @@
 name: first workflow
-on: push
+on:
+  push:
+  pull_request:
+    # branches:
+    #   - main
+    #   - dev
+    # comment all if you want that it will run on every pr
+
 jobs:
   first-job:
     runs-on: ubuntu-latest
