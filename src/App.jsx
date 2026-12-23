@@ -1,6 +1,8 @@
+import { useState } from "react";
 import "./App.css";
 
 function App() {
+  const [count, setcount] = useState(0);
   return (
     <>
       <h1>code step by step</h1>
